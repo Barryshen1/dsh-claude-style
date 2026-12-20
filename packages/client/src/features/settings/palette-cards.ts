@@ -27,7 +27,7 @@ function isBrandPreset(scheme: PaletteScheme) {
   return BRAND_PRESETS.includes(scheme.id)
 }
 
-function PaletteCards(props: { prefs: Prefs, write: SettingsView['write'] }) {
+export function PaletteCards(props: { prefs: Prefs, write: SettingsView['write'] }) {
   const { prefs, write } = props
   const following = prefs.paletteColors === PALETTE_COLORING_BRAND
   const painted = following ? BRAND_DEFAULT_PRESETS[prefs.brand] : prefs.paletteColors

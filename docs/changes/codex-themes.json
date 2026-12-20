@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-20",
+  "group": "improvements",
+  "order": 0,
+  "external": true,
+  "zh": "为 Codex 桌面版提供离线配色编辑器与插件，复用原有六套预设和配色管理器，可将内置或自定义方案分别导出为浅色、深色主题。",
+  "en": "Use the original palette manager and six presets in an offline editor and plugin for Codex desktop. Export built-in and custom schemes as light and dark themes."
+}

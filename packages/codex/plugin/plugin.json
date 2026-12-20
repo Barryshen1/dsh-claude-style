@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-style",
+  "version": "2.0.0",
+  "description": "Edit the original DSH Claude Style schemes and export native Codex desktop themes.",
+  "repository": "https://github.com/Barryshen1/dsh-claude-style",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DSH Claude Style for Codex",
+        "shortDescription": "Use the original DSH palette editor with Codex",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Open the DSH Claude Style palette editor.",
+          "Generate the original Claude light and dark themes for Codex.",
+          "Use the Forest scheme with system fonts."
+        ],
+        "brandColor": "#D97757"
+      }
+    }
+  }
+}

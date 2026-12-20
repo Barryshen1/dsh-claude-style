@@ -14,6 +14,12 @@
 
 </div>
 
+## Codex desktop
+
+This fork adds the original DSH palette manager to a Codex plugin. [Download the offline editor](https://github.com/Barryshen1/dsh-claude-style/raw/refs/heads/codex-plugin/plugins/codex-style/skills/codex-style/assets/DSH-Claude-Style.html) · [Copy a theme](https://github.com/Barryshen1/dsh-claude-style/blob/codex-plugin/THEMES.md) · [Install or build the plugin](packages/codex/README.md)
+
+Click a scheme name to select it or a swatch to edit it. Choose **Copy theme** under Light or Dark, then import it in **Codex → Settings → Appearance**. Codex keeps its own layout and interactions. The previews and installation instructions below cover DeepSeek Harness.
+
 ## Preview
 
 Switch between Claude and DeepSeek styles under Theme style in plugin settings; light and dark modes follow the system. Appearance includes six built-in color presets — Claude, DeepSeek, Parchment, Forest, Dusk and Rose — and lets you edit presets or create, duplicate, rename and delete custom color schemes.

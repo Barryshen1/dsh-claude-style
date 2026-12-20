@@ -1,0 +1,4 @@
+interface:
+  display_name: "DSH Claude Style for Codex"
+  short_description: "Edit original DSH palettes for Codex desktop"
+  default_prompt: "Use $codex-style to open the DSH Claude Style palette editor."

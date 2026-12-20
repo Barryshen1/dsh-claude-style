@@ -14,6 +14,12 @@
 
 </div>
 
+## Codex 桌面版
+
+这个分支复用原项目的配色管理器，为 Codex 桌面版导出主题。[下载离线编辑器](https://github.com/Barryshen1/dsh-claude-style/raw/refs/heads/codex-plugin/plugins/codex-style/skills/codex-style/assets/DSH-Claude-Style.html) · [直接复制主题](https://github.com/Barryshen1/dsh-claude-style/blob/codex-plugin/THEMES.md) · [安装或构建插件](packages/codex/README.md)
+
+点击方案名称选择配色，点击色块编辑。分别复制浅色和深色主题，在 Codex「设置 → 外观」中导入对应模式。Codex 保留自己的布局和交互。下方预览和安装步骤适用于 DeepSeek Harness。
+
 ## 预览
 
 在插件设置的「主题风格」中切换 Claude 与 DeepSeek 风格，明暗外观跟随系统。外观设置内置 Claude、DeepSeek、羊皮纸、森林、暮色、蔷薇六套配色预设，支持修改预设，或新建、复制、重命名与删除配色方案。
