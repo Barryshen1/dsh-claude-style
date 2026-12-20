@@ -4,6 +4,28 @@
 
 This fork uses the palette cards, scheme manager, colour editor, settings translations and theme tokens from DSH Claude Style 0.23.4. Choose Claude, DeepSeek, Parchment, Forest, Dusk or Rose. Each scheme contains both appearances.
 
+## Codex DSH for Mac
+
+Codex DSH is an independent macOS client for the [Codex app server](https://learn.chatgpt.com/docs/app-server). The theme plugin below is optional. The client reuses DSH's DeepSeek color tokens, logo files, fonts, dashboard CSS and Whalegirl sheets. It renders Codex conversations and actions in its own WebKit window. The OpenAI app keeps its original layout.
+
+Build on macOS 13 or later with Xcode command line tools, Node.js 22, and a signed-in Codex installation that supports the current experimental app-server protocol. Run these commands from the root of the `codex` branch.
+
+```sh
+npm ci --ignore-scripts
+node scripts/build/codex-desktop.mjs
+"lib/codex-desktop/Codex DSH.app/Contents/MacOS/CodexDSH" --check
+open "lib/codex-desktop/Codex DSH.app"
+```
+
+The locally signed app can be moved to Applications. It looks for the bundled Codex CLI, then a Homebrew installation. Set `CODEX_CLI_PATH` when launching the executable to choose a different CLI. The read-only check prints counts and layout measurements, opens the latest chat if available and exits without starting a turn.
+
+- Choose the folder above the composer before sending. Workspace edits and Read only both request approval when required. Images are sent as local image inputs. Other attachments reference local paths the workspace must permit Codex to read.
+- **⌘N** starts a chat, **⌘K** searches loaded titles and folders, and **⌘B** toggles the sidebar. **More** changes the local appearance, display name and mascot. Settings live in `$CODEX_HOME/codex-dsh.json` (normally `~/.codex/codex-dsh.json`).
+- Chat history comes from the current account. Opening a chat reads five turns at a time. Sending resumes it. Complete or stop the active turn before switching chats. Avoid writing to the same chat from two windows at once.
+- The sidebar clock opens recent chats. Plugins lists installed Codex plugins. Chat counts cover loaded conversations. The calendar uses account token data when available and otherwise shows saved chat activity. DSH-only workflows such as scheduled tasks stay in DSH.
+
+Mac 用户可按上方命令构建并打开独立的 Codex DSH 窗口。点击输入框上方的文件夹选择工作区，在「More」中调整外观、昵称和鲸娘。打开已有会话只读取历史，发送时才继续该会话。请避免在两个窗口同时向同一会话发消息。
+
 ## Use a theme
 
 1. In Codex desktop, open **Settings → Appearance**. Save a copy of your current theme for each mode you plan to change.

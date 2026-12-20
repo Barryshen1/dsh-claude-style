@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-20",
+  "group": "improvements",
+  "order": 1,
+  "external": true,
+  "zh": "新增 Mac 版 Codex DSH 独立窗口，可在 DeepSeek 首页、宽松工作区侧栏和鲸娘输入框中使用本机 Codex 会话。",
+  "en": "Open local Codex chats on Mac in a separate DeepSeek window with the DSH dashboard, relaxed workspace sidebar and Whalegirl composer."
+}

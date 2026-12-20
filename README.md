@@ -16,6 +16,8 @@
 
 ## Codex 桌面版
 
+需要 DeepSeek 首页、宽松侧栏、会话视图和鲸娘输入框时，可[构建 Mac 版 Codex DSH](packages/codex/README.md#codex-dsh-for-mac)。这个独立窗口通过本机 Codex 应用服务器沿用已有登录状态，保留 OpenAI 官方应用。
+
 这个分支复用原项目的配色管理器，为 Codex 桌面版导出主题。[下载离线编辑器](https://github.com/Barryshen1/dsh-claude-style/raw/refs/heads/codex-plugin/plugins/codex-style/skills/codex-style/assets/DSH-Claude-Style.html) · [直接复制主题](https://github.com/Barryshen1/dsh-claude-style/blob/codex-plugin/THEMES.md) · [安装或构建插件](packages/codex/README.md)
 
 点击方案名称选择配色，点击色块编辑。分别复制浅色和深色主题，在 Codex「设置 → 外观」中导入对应模式。Codex 保留自己的布局和交互。下方预览和安装步骤适用于 DeepSeek Harness。
